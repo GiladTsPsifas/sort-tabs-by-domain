@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ticket</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font: 600 22px system-ui, sans-serif;
+        text-align: center;
+        padding: 24px;
+        max-width: 90vw;
+        background: #0f3d47;
+        color: #f4efe4;
+      }
+      .hint {
+        font: 400 13px system-ui, sans-serif;
+        opacity: 0.75;
+      }
+    </style>
+  </head>
+  <body>
+    <span id="key">Ticket</span>
+    <span class="hint">Epic / family window label (Chrome OS title = active tab)</span>
+    <script src="label.js"></script>
+  </body>
+</html>

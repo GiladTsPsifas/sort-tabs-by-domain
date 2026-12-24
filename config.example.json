@@ -1,0 +1,7 @@
+{
+  "jiraSiteUrl": "https://your-company.atlassian.net",
+  "jiraProjectKeys": ["WEB", "OPS"],
+  "ticketMinDigits": 1,
+  "branchInfixes": [],
+  "ticketSites": ["github.com", "gitlab.com", "slack.com"]
+}

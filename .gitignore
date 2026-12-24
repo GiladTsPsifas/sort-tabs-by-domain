@@ -5,3 +5,6 @@ Thumbs.db
 .vscode/
 *.swp
 *~
+node_modules/
+# Your workplace's values (see config.example.json)
+config.local.json

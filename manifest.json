@@ -1,11 +1,42 @@
 {
   "manifest_version": 3,
   "name": "Sort Tabs by Domain",
-  "version": "1.3.4",
-  "description": "Dedupe (configurable URL rules, same GitHub PR / Jira board), sort by domain/path/title, undo.",
-  "permissions": ["tabs", "storage", "alarms"],
+  "version": "1.14.0",
+  "description": "Dedupe, close finished Jira/PRs, sort by domain, live-route tabs into one window per Jira epic/family, undo.",
+  "permissions": [
+    "tabs",
+    "windows",
+    "tabGroups",
+    "contextMenus",
+    "storage",
+    "alarms",
+    "scripting",
+    "activeTab",
+    "system.display"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["toast.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://*.atlassian.net/*", "*://*/*browse/*"],
+      "js": ["common.js", "title-shorten.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://github.com/*/*/pull/*"],
+      "js": ["common.js", "pr-key.js"],
+      "run_at": "document_end"
+    }
+  ],
   "action": {
-    "default_title": "Sort tabs by domain & remove duplicates",
+    "default_title": "Sort this window (right-click for Sort all tabs)",
     "default_icon": {
       "16": "icons/icon16.png",
       "48": "icons/icon48.png",

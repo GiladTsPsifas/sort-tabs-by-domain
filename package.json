@@ -1,0 +1,12 @@
+{
+  "name": "sort-tabs-by-domain",
+  "private": true,
+  "version": "1.14.0",
+  "description": "Chrome extension: dedupe, close finished Jira/PRs, sort by domain, route by Jira family",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
